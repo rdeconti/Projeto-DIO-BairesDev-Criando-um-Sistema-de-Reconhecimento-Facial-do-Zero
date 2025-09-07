@@ -1,4 +1,4 @@
-# Projeto-DIO-BairesDev-Cálculo-de-Métricas-de-Avaliação-de-Aprendizado
+# Projeto-DIO-BairesDev-Criando-um-Sistema-de-Reconhecimento-Facial-do-Zero
 
 :spiral_calendar: Atualizado em 7 de setembro de 2025 :heart:
 
